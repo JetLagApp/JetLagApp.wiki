@@ -49,7 +49,8 @@
     - git rebase main
       - rebase conflict 확인시 해결
         - Xcode를 열어서 conflict 해결 후 git add ., git rebase --continue 입력
+          - commit message 수정 혹은 유지
         - 되돌리고 싶으면 git rebase --abort 입력
         - **반드시 build, run 확인!**
-        - git push -f origin feature/calendar 입력
+    - git push -f origin feature/calendar 입력
     - Github에서 merge 후 branch 삭제
